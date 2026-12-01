@@ -27,5 +27,8 @@
     "whatsapp",
     "rich-messages",
     "interactive-html"
-  ]
+  ],
+  "scripts": {
+    "test": "node test/smoke.js"
+  }
 }
