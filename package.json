@@ -1,0 +1,31 @@
+{
+  "name": "@redxmini/rich",
+  "version": "1.0.0",
+  "description": "REDX RICH interactive HTML cards, buttons, carousels and game views for Baileys-compatible WhatsApp bots.",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./games": "./games.js"
+  },
+  "type": "commonjs",
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT",
+  "author": "Abdul Rehman Rajpoot",
+  "peerDependencies": {
+    "@whiskeysockets/baileys": "*"
+  },
+  "peerDependenciesMeta": {
+    "@whiskeysockets/baileys": {
+      "optional": true
+    }
+  },
+  "keywords": [
+    "redx",
+    "baileys",
+    "whatsapp",
+    "rich-messages",
+    "interactive-html"
+  ]
+}
